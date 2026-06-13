@@ -1,0 +1,2 @@
+# Demystifying-Time-Entropy-Causality-Gravity-Space-in-Energy-Gradient-Driven-Computational-Universe
+Space is a fixed yet deformable network. Time counts each step of energy redistributing itself across it. Mass is a compressed region locked in place. Gravity is the stretching of the surrounding network. This book presents a simple picture: every process in the universe is just energy redistributing across space.
