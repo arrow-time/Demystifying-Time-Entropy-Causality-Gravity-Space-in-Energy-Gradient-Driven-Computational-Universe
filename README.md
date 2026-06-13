@@ -12,3 +12,8 @@ This model is situated within a philosophical stance that can be characterized a
 Time, entropy, gravity, and mass emerge from a single network: a topologically fixed network composed of Space Elementary Quanta (SEQ). Time counts irreversible energy transfers across this network. Entropy is the multiplicative product of all SEQ energies, calculable step by step. Local compression of the network, locked by a chiral Higgs-like mechanism, stores elastic energy as mass, while the surrounding stretched space manifests as gravity. The model predicts a small but measurable difference between the magnetic moments of the positron and the electron. Cosmologically, the universe oscillates through compression and expansion cycles, irreversibly homogenizing energy toward maximum-entropy thermal equilibrium. Dark matter is interpreted as weakly compressed locked states, and dark energy as the network’s ground-state tension. This framework offers a unified, realistic picture of quantum and gravitational phenomena without non-local interactions or statistical approximations.
 
 Book's Link:https://doi.org/10.5281/zenodo.20678065
+
+Based on previous manuscripts and preprints, this is an adapted version with brief explanations preceding each chapter, tailored for a general audience.
+
+Previous Draft Updated from 2025-02-02 : https://doi.org/10.5281/zenodo.14788393 
+Previous preprint version: Zhi Kai, Z. (2026). https://doi.org/10.20944/preprints202505.0270.v13
